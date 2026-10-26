@@ -1,0 +1,192 @@
+/* src/App.css */
+
+:root {
+  --bg-color: #e0f7fa; /* Fondo celeste claro */
+  --bg-gradient: radial-gradient(circle at top right, #b2ebf2, #e0f7fa);
+  --panel-bg: #ffffff; /* Panel blanco para contrastar */
+  --text-main: #2c3e50; /* Texto oscuro para fácil lectura */
+  --text-muted: #546e7a;
+  --accent: #0288d1; /* Azul vibrante para botones */
+  --accent-hover: #026aa7;
+  --correct: #43a047; /* Verde moderno */
+  --incorrect: #e53935; /* Rojo moderno */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  background-image: var(--bg-gradient);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.contenedor-app {
+  width: 90%;
+  max-width: 650px;
+  background-color: var(--panel-bg);
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08); /* Sombra suave que da efecto de flotación */
+  text-align: center;
+}
+
+/* Títulos y textos */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: var(--accent);
+}
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+p {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+/* Botones Generales */
+button {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px; /* Botones más redondeados y amigables */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin: 8px;
+  box-shadow: 0 4px 12px rgba(2, 136, 209, 0.3);
+}
+
+button:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px); /* Efecto de elevarse al pasar el mouse */
+  box-shadow: 0 6px 16px rgba(2, 136, 209, 0.4);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Pantalla Cuestionario - Cabecera */
+.cabecera-juego {
+  display: flex;
+  justify-content: space-between; /* Distribuye el espacio entre los 3 elementos */
+  align-items: center;
+  background-color: #f1f8e9; /* Un tono muy sutil para diferenciar la cabecera */
+  padding: 15px 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #33691e;
+  border: 1px solid #c5e1a5;
+}
+
+/* Tarjeta de Opciones */
+.contenedor-opciones {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Más espacio entre las respuestas */
+  margin-top: 20px;
+}
+
+.boton-opcion {
+  background-color: #f5f7fa;
+  color: var(--text-main);
+  font-size: 1.1rem;
+  padding: 18px;
+  border-radius: 12px;
+  border: 2px solid #e4e7eb;
+  text-align: center;
+  box-shadow: none;
+  transition: all 0.2s;
+}
+
+.boton-opcion:hover:not(:disabled) {
+  background-color: #e3f2fd;
+  border-color: #90caf9;
+  transform: translateY(-2px);
+}
+
+/* Clases dinámicas para Correcto/Incorrecto */
+.boton-opcion.correcta {
+  background-color: var(--correct) !important;
+  border-color: var(--correct) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(67, 160, 71, 0.4) !important;
+}
+
+.boton-opcion.incorrecta {
+  background-color: var(--incorrect) !important;
+  border-color: var(--incorrect) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(229, 57, 53, 0.4) !important;
+}
+
+/* Formularios, Inputs y Selects */
+input[type="text"], select {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 2px solid #cfd8dc;
+  background-color: #fcfcfc;
+  color: var(--text-main);
+  font-size: 1rem;
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 20px;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+input[type="text"]:focus, select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* Archivos */
+input[type="file"] {
+  margin: 15px 0;
+  font-size: 0.95rem;
+}
+
+/* Ranking */
+.pantalla-ranking h2 {
+  color: var(--accent);
+}
+
+ol {
+  background-color: #f8fafc;
+  padding: 20px 20px 20px 40px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 30px;
+}
+
+li {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+li:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}

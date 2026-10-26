@@ -1,0 +1,122 @@
+[
+{
+"tematica": "Química",
+"pregunta": "¿Cuál es el símbolo químico del agua?",
+"opciones": ["HO", "H2O", "HO2"],
+"respuestaCorrecta": "H2O"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Qué elemento es el más abundante en el universo?",
+"opciones": ["Oxígeno", "Carbono", "Hidrógeno"],
+"respuestaCorrecta": "Hidrógeno"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cuál es el símbolo químico del oro?",
+"opciones": ["Ag", "Au", "Or"],
+"respuestaCorrecta": "Au"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Qué partícula subatómica tiene carga eléctrica positiva?",
+"opciones": ["Electrón", "Neutrón", "Protón"],
+"respuestaCorrecta": "Protón"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cuál es el valor del pH del agua pura a temperatura ambiente?",
+"opciones": ["5", "7", "9"],
+"respuestaCorrecta": "7"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Qué científico es acreditado por la creación de la primera tabla periódica?",
+"opciones": ["Dmitri Mendeléyev", "Marie Curie", "Albert Einstein"],
+"respuestaCorrecta": "Dmitri Mendeléyev"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cuál de estos metales es líquido a temperatura ambiente?",
+"opciones": ["Hierro", "Plomo", "Mercurio"],
+"respuestaCorrecta": "Mercurio"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Qué tipo de enlace químico se forma al compartir electrones?",
+"opciones": ["Iónico", "Covalente", "Metálico"],
+"respuestaCorrecta": "Covalente"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cuál es la fórmula química de la sal de mesa (cloruro de sodio)?",
+"opciones": ["NaCl", "KCl", "NaCO3"],
+"respuestaCorrecta": "NaCl"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Qué gas es esencial para la respiración de los seres humanos?",
+"opciones": ["Dióxido de carbono", "Nitrógeno", "Oxígeno"],
+"respuestaCorrecta": "Oxígeno"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Qué partícula se encuentra en el núcleo del átomo y no tiene carga eléctrica?",
+"opciones": ["Protón", "Neutrón", "Electrón"],
+"respuestaCorrecta": "Neutrón"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cuál es el número atómico del carbono?",
+"opciones": ["6", "12", "14"],
+"respuestaCorrecta": "6"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cómo se llama el proceso en el que un líquido pasa a estado gaseoso?",
+"opciones": ["Condensación", "Sublimación", "Evaporación"],
+"respuestaCorrecta": "Evaporación"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Qué término define a una sustancia que acelera una reacción química sin consumirse en ella?",
+"opciones": ["Inhibidor", "Catalizador", "Reactivo"],
+"respuestaCorrecta": "Catalizador"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cuál es el símbolo químico del hierro?",
+"opciones": ["Ir", "Fe", "Hi"],
+"respuestaCorrecta": "Fe"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Qué ácido se encuentra de forma natural en el estómago humano para ayudar a la digestión?",
+"opciones": ["Ácido sulfúrico", "Ácido cítrico", "Ácido clorhídrico"],
+"respuestaCorrecta": "Ácido clorhídrico"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cómo se llama a una mezcla homogénea de dos o más sustancias?",
+"opciones": ["Solución", "Emulsión", "Suspensión"],
+"respuestaCorrecta": "Solución"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cuál es el gas más abundante en la atmósfera de la Tierra?",
+"opciones": ["Oxígeno", "Dióxido de carbono", "Nitrógeno"],
+"respuestaCorrecta": "Nitrógeno"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Cómo se llama la zona central de un átomo?",
+"opciones": ["Corteza", "Núcleo", "Nube electrónica"],
+"respuestaCorrecta": "Núcleo"
+},
+{
+"tematica": "Química",
+"pregunta": "¿Qué elemento tiene el símbolo 'Na'?",
+"opciones": ["Neón", "Sodio", "Níquel"],
+"respuestaCorrecta": "Sodio"
+}
+]

@@ -1,0 +1,374 @@
+[
+  {
+    "tematica": "MEPSI",
+    "pregunta": "¿Qué modelo de ciclo de vida del software se caracteriza por ser estrictamente secuencial y no permitir retrocesos?",
+    "opciones": ["Modelo en Cascada", "Modelo Espiral", "Desarrollo Ágil"],
+    "respuestaCorrecta": "Modelo en Cascada"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "¿Cuál de estas opciones NO es una fase típica del ciclo de vida del desarrollo de sistemas (SDLC)?",
+    "opciones": ["Análisis de requisitos", "Mantenimiento", "Compilación en hardware"],
+    "respuestaCorrecta": "Compilación en hardware"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "¿Qué herramienta se utiliza habitualmente para planificar y programar tareas en la gestión de un proyecto?",
+    "opciones": ["Diagrama de Gantt", "Diagrama de Clases", "Diagrama de Entidad-Relación"],
+    "respuestaCorrecta": "Diagrama de Gantt"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "¿Qué métrica evalúa el beneficio económico obtenido en relación con el costo de inversión de un proyecto informático?",
+    "opciones": ["ROI (Retorno de Inversión)", "TCO (Costo Total de Propiedad)", "KPI (Indicador Clave de Rendimiento)"],
+    "respuestaCorrecta": "ROI (Retorno de Inversión)"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "En las metodologías ágiles, ¿cómo se denomina a la entrega funcional y potencialmente entregable al final de una iteración?",
+    "opciones": ["Incremento", "Prototipo", "Beta Release"],
+    "respuestaCorrecta": "Incremento"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "¿Qué tipo de mantenimiento se realiza para adaptar el software a un nuevo entorno de hardware o sistema operativo?",
+    "opciones": ["Mantenimiento Adaptativo", "Mantenimiento Correctivo", "Mantenimiento Perfectivo"],
+    "respuestaCorrecta": "Mantenimiento Adaptativo"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "¿Qué técnica de estimación de proyectos utiliza la experiencia de múltiples expertos de forma anónima para llegar a un consenso?",
+    "opciones": ["Método Delphi", "Puntos de Función", "Estimación Paramétrica"],
+    "respuestaCorrecta": "Método Delphi"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "¿Cuál es el objetivo principal del análisis de viabilidad técnica?",
+    "opciones": ["Determinar si la tecnología necesaria existe y está disponible", "Calcular si el proyecto generará ganancias", "Evaluar si el proyecto cumple con las leyes vigentes"],
+    "respuestaCorrecta": "Determinar si la tecnología necesaria existe y está disponible"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "En UML, ¿qué diagrama muestra la interacción entre el sistema y sus usuarios externos?",
+    "opciones": ["Diagrama de Casos de Uso", "Diagrama de Secuencia", "Diagrama de Despliegue"],
+    "respuestaCorrecta": "Diagrama de Casos de Uso"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "¿Qué concepto define a un riesgo en la gestión de proyectos?",
+    "opciones": ["Un evento incierto que puede afectar positiva o negativamente al proyecto", "Un error de código crítico", "Un gasto imprevisto ya ejecutado"],
+    "respuestaCorrecta": "Un evento incierto que puede afectar positiva o negativamente al proyecto"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "¿Cuál de las siguientes pruebas de software evalúa el sistema en su conjunto para verificar que cumple con los requisitos?",
+    "opciones": ["Pruebas del Sistema", "Pruebas Unitarias", "Pruebas de Integración"],
+    "respuestaCorrecta": "Pruebas del Sistema"
+  },
+  {
+    "tematica": "MEPSI",
+    "pregunta": "En la etapa de relevamiento, ¿cuál de estas es una técnica directa de recolección de información?",
+    "opciones": ["Entrevista al usuario", "Revisión de manuales antiguos", "Análisis de bases de datos existentes"],
+    "respuestaCorrecta": "Entrevista al usuario"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "¿Cuál es el resultado de la raíz cuadrada de 144?",
+    "opciones": ["12", "14", "16"],
+    "respuestaCorrecta": "12"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "¿Cómo se llama el triángulo que tiene los tres lados de diferente longitud?",
+    "opciones": ["Isósceles", "Equilátero", "Escaleno"],
+    "respuestaCorrecta": "Escaleno"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "¿Cuál es el valor aproximado del número Pi (π)?",
+    "opciones": ["3.1416", "3.1614", "3.1461"],
+    "respuestaCorrecta": "3.1416"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "¿A cuántos grados equivale un ángulo recto?",
+    "opciones": ["45°", "90°", "180°"],
+    "respuestaCorrecta": "90°"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "¿Cuál es la fórmula para calcular el área de un círculo?",
+    "opciones": ["π * r^2", "2 * π * r", "π * d"],
+    "respuestaCorrecta": "π * r^2"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "¿Qué nombre recibe un polígono de ocho lados?",
+    "opciones": ["Hexágono", "Heptágono", "Octágono"],
+    "respuestaCorrecta": "Octágono"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "En una ecuación de segundo grado, ¿cómo se llama el término b^2 - 4ac?",
+    "opciones": ["Discriminante", "Determinante", "Coeficiente"],
+    "respuestaCorrecta": "Discriminante"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "¿Cuál es el logaritmo en base 10 de 100?",
+    "opciones": ["1", "2", "10"],
+    "respuestaCorrecta": "2"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "¿Cuánto suman los ángulos internos de cualquier triángulo?",
+    "opciones": ["90°", "180°", "360°"],
+    "respuestaCorrecta": "180°"
+  },
+  {
+    "tematica": "Matemáticas",
+    "pregunta": "¿Qué es un número primo?",
+    "opciones": ["El que solo es divisible por 1 y por sí mismo", "El que es par", "El que termina en 0 o 5"],
+    "respuestaCorrecta": "El que solo es divisible por 1 y por sí mismo"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Qué establece la Primera Ley de Newton?",
+    "opciones": ["La ley de la inercia", "La ley de acción y reacción", "La ley de la gravitación universal"],
+    "respuestaCorrecta": "La ley de la inercia"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Cuál es la unidad de medida de la fuerza en el Sistema Internacional?",
+    "opciones": ["Joule", "Pascal", "Newton"],
+    "respuestaCorrecta": "Newton"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Cuál es la velocidad de la luz en el vacío?",
+    "opciones": ["300.000 km/s", "150.000 km/s", "1.000.000 km/s"],
+    "respuestaCorrecta": "300.000 km/s"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Qué magnitud física mide un voltímetro?",
+    "opciones": ["Intensidad de corriente", "Diferencia de potencial (Voltaje)", "Resistencia eléctrica"],
+    "respuestaCorrecta": "Diferencia de potencial (Voltaje)"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Cuál es el valor promedio de la aceleración de la gravedad en la superficie terrestre?",
+    "opciones": ["9.8 m/s²", "10.5 m/s²", "8.9 m/s²"],
+    "respuestaCorrecta": "9.8 m/s²"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Qué partícula subatómica tiene carga eléctrica negativa?",
+    "opciones": ["Protón", "Neutrón", "Electrón"],
+    "respuestaCorrecta": "Electrón"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Cómo se llama el cambio de estado de sólido a gas sin pasar por líquido?",
+    "opciones": ["Evaporación", "Sublimación", "Condensación"],
+    "respuestaCorrecta": "Sublimación"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Qué fórmula representa la energía cinética de un cuerpo?",
+    "opciones": ["m * g * h", "1/2 * m * v^2", "F * d"],
+    "respuestaCorrecta": "1/2 * m * v^2"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Quién formuló la Teoría de la Relatividad General?",
+    "opciones": ["Isaac Newton", "Albert Einstein", "Galileo Galilei"],
+    "respuestaCorrecta": "Albert Einstein"
+  },
+  {
+    "tematica": "Física",
+    "pregunta": "¿Qué propiedad de los fluidos ofrece resistencia a fluir?",
+    "opciones": ["Densidad", "Presión", "Viscosidad"],
+    "respuestaCorrecta": "Viscosidad"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "¿Qué capacidad física permite mantener un esfuerzo prolongado en el tiempo?",
+    "opciones": ["Fuerza máxima", "Velocidad", "Resistencia"],
+    "respuestaCorrecta": "Resistencia"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "En ejercicios de calistenia o musculación, ¿qué agarre se utiliza cuando las palmas de las manos miran hacia adelante o hacia abajo?",
+    "opciones": ["Agarre Supino", "Agarre Prono", "Agarre Neutro"],
+    "respuestaCorrecta": "Agarre Prono"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "¿Cuántos jugadores conforman un equipo titular en un partido de fútbol 11?",
+    "opciones": ["10", "11", "12"],
+    "respuestaCorrecta": "11"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "¿Qué músculo es el antagonista principal del bíceps braquial?",
+    "opciones": ["Deltoides", "Tríceps", "Pectoral"],
+    "respuestaCorrecta": "Tríceps"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "Durante una sentadilla pesada, ¿cuál es el grupo muscular principal involucrado en la extensión de la rodilla?",
+    "opciones": ["Isquiotibiales", "Cuádriceps", "Gemelos"],
+    "respuestaCorrecta": "Cuádriceps"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "¿Cuál es el único jugador en el campo de fútbol que puede tocar el balón con las manos durante el juego activo?",
+    "opciones": ["El capitán", "El defensor central", "El arquero"],
+    "respuestaCorrecta": "El arquero"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "¿Qué objetivo principal tiene la fase de entrada en calor o calentamiento?",
+    "opciones": ["Aumentar la temperatura corporal y prevenir lesiones", "Mejorar la hipertrofia", "Relajar la musculatura"],
+    "respuestaCorrecta": "Aumentar la temperatura corporal y prevenir lesiones"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "En entrenamiento de fuerza, ¿qué músculo se enfatiza principalmente con el ejercicio de vuelos laterales?",
+    "opciones": ["Deltoides medio", "Dorsal ancho", "Pectoral mayor"],
+    "respuestaCorrecta": "Deltoides medio"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "¿Qué deporte se juega en una cancha de 18x9 metros dividida por una red alta?",
+    "opciones": ["Tenis", "Voleibol", "Bádminton"],
+    "respuestaCorrecta": "Voleibol"
+  },
+  {
+    "tematica": "Educación Física",
+    "pregunta": "¿Qué capacidad física se trabaja principalmente con la elongación y los estiramientos?",
+    "opciones": ["Coordinación", "Agilidad", "Flexibilidad"],
+    "respuestaCorrecta": "Flexibilidad"
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "¿Qué palabra reservada se utiliza para declarar una variable que no puede ser reasignada?",
+    "opciones": ["let", "var", "const"],
+    "respuestaCorrecta": "const"
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "¿Qué método de los arrays de JavaScript se utiliza para crear un nuevo array filtrando los elementos que cumplan una condición?",
+    "opciones": ["map()", "filter()", "reduce()"],
+    "respuestaCorrecta": "filter()"
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "¿Qué significa DOM en el desarrollo web?",
+    "opciones": ["Document Object Model", "Data Object Manager", "Dynamic Output Method"],
+    "respuestaCorrecta": "Document Object Model"
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "¿Qué operador se utiliza en JavaScript para verificar igualdad estricta (valor y tipo de dato)?",
+    "opciones": ["==", "===", "="],
+    "respuestaCorrecta": "==="
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "¿Qué tipo de dato devuelve la expresión `typeof null` en JavaScript por un error histórico del lenguaje?",
+    "opciones": ["null", "undefined", "object"],
+    "respuestaCorrecta": "object"
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "¿Qué estructura se utiliza para manejar excepciones o errores en el código?",
+    "opciones": ["if...else", "try...catch", "switch...case"],
+    "respuestaCorrecta": "try...catch"
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "¿Qué método nativo se usa para convertir un objeto de JavaScript en una cadena de texto JSON?",
+    "opciones": ["JSON.stringify()", "JSON.parse()", "JSON.convert()"],
+    "respuestaCorrecta": "JSON.stringify()"
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "¿Cómo se llama el objeto que representa la terminación o el fracaso eventual de una operación asíncrona?",
+    "opciones": ["Callback", "Promise", "Async"],
+    "respuestaCorrecta": "Promise"
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "¿Qué función nativa permite ejecutar un bloque de código después de que transcurra un tiempo determinado?",
+    "opciones": ["setInterval()", "setTimeout()", "delay()"],
+    "respuestaCorrecta": "setTimeout()"
+  },
+  {
+    "tematica": "JavaScript",
+    "pregunta": "En React, ¿qué hook se utiliza para sincronizar un componente con un sistema externo o manejar efectos secundarios?",
+    "opciones": ["useState", "useContext", "useEffect"],
+    "respuestaCorrecta": "useEffect"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "Al levantar un servidor local de desarrollo con Vite por defecto, ¿qué puerto suele utilizarse?",
+    "opciones": ["3000", "5173", "8080"],
+    "respuestaCorrecta": "5173"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "En la arquitectura de software PERN, ¿qué tecnología representa la letra 'P' para el manejo de la base de datos?",
+    "opciones": ["PHP", "PostgreSQL", "Python"],
+    "respuestaCorrecta": "PostgreSQL"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "¿Qué código de estado HTTP indica que el recurso solicitado no fue encontrado en el servidor?",
+    "opciones": ["200 OK", "404 Not Found", "500 Internal Server Error"],
+    "respuestaCorrecta": "404 Not Found"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "¿Qué patrón arquitectónico divide el software en Modelo, Vista y Controlador?",
+    "opciones": ["MVC", "Microservicios", "Serverless"],
+    "respuestaCorrecta": "MVC"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "Al implementar autenticación en un backend con Express y Node.js, ¿qué formato estándar se utiliza comúnmente para los tokens (JWT)?",
+    "opciones": ["Java Web Token", "JSON Web Token", "JavaScript Window Token"],
+    "respuestaCorrecta": "JSON Web Token"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "¿Qué lenguaje de etiquetas se utiliza para estructurar semánticamente el contenido de una página web?",
+    "opciones": ["CSS", "HTML", "XML"],
+    "respuestaCorrecta": "HTML"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "¿Qué significa el acrónimo API en el desarrollo de software?",
+    "opciones": ["Application Programming Interface", "Advanced Program Integration", "Automated Process Interface"],
+    "respuestaCorrecta": "Application Programming Interface"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "¿Cuál de los siguientes es el sistema de control de versiones distribuido más utilizado en la industria?",
+    "opciones": ["SVN", "Mercurial", "Git"],
+    "respuestaCorrecta": "Git"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "¿Qué método HTTP se utiliza de forma estándar para crear un nuevo registro o recurso en una API REST?",
+    "opciones": ["GET", "POST", "DELETE"],
+    "respuestaCorrecta": "POST"
+  },
+  {
+    "tematica": "Desarrollos de sistemas Web",
+    "pregunta": "En la gestión de inventarios para sistemas, ¿qué significa la sigla FEFO?",
+    "opciones": ["First Expired, First Out", "Fast Enterprise Forwarding Operations", "File Error Format Output"],
+    "respuestaCorrecta": "First Expired, First Out"
+  }
+]
